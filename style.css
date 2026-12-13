@@ -223,7 +223,7 @@ nav {
   border-radius: 50%;
   top: 10px;
   left: 10px;
-  border-radius: 5px solid #626262;
+  border: 5px solid #1876f2;
 }
 .story p {
   position: absolute;
@@ -233,23 +233,31 @@ nav {
   color: #fff;
   font-size: 14px;
 }
-.strory1 {
+.story1 {
   background-image:
     linear-gradient(transparent, rgba(0, 0, 0, 0.5)), url(images/status-1.png);
 }
-.strory2 {
+.story2 {
   background-image:
     linear-gradient(transparent, rgba(0, 0, 0, 0.5)), url(images/status-2.png);
 }
-.strory3 {
+.story3 {
   background-image:
     linear-gradient(transparent, rgba(0, 0, 0, 0.5)), url(images/status-3.png);
 }
-.strory4 {
+.story4 {
   background-image:
     linear-gradient(transparent, rgba(0, 0, 0, 0.5)), url(images/status-4.png);
 }
-.strory5 {
+.story5 {
   background-image:
     linear-gradient(transparent, rgba(0, 0, 0, 0.5)), url(images/status-5.png);
+}
+.story.story1 img {
+  top: unset;
+  left: 50%;
+  bottom: 40px;
+  transform: translateX(-50%);
+  border: 0;
+  width: 35px;
 }
